@@ -4,3 +4,4 @@ make_test_folder/
 model_weight/
 mot/
 test_img/
+pretrained/
